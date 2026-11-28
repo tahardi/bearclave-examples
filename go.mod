@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/deepnoodle-ai/risor/v2 v2.2.0
-	github.com/expr-lang/expr v1.17.8
+	github.com/expr-lang/expr v1.18.1
 	github.com/google/cel-go v0.31.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
